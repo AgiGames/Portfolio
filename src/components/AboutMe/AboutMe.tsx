@@ -44,7 +44,7 @@ function AboutMe() {
             </Card>
             <Card>
                 <CardHeader className="gap-4 h-fit">
-                    <CardTitle className="text-3xl">Programming Languages</CardTitle>
+                    <CardTitle className="text-3xl">My Programming Languages</CardTitle>
                     <Separator orientation="horizontal" className="h-px bg-accent-foreground"/>
                 </CardHeader>
                 <CardContent className="h-full flex items-center justify-center">
