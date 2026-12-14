@@ -36,14 +36,15 @@ function NavigationBar({ setPage }: NavigationProps) {
 	return (
 		<>
 		<div className={cn(visible? "translate-y-0" : "-translate-y-full", "fixed left-0 flex justify-center w-full z-1000 transition-all rounded-full")}>
-			<ButtonGroup >
+			<ButtonGroup>
 				<Button 
 					value="about-me"
 					onClick={
 						() => setPage("about-me")
 					}
+					className="h-15 flex justify-center items-center"
 				>
-					<Avatar size="sm">
+					<Avatar size="lg">
 						<AvatarImage
 							src="https://github.com/AgiGames.png"
 							alt="@AgiGames"
@@ -52,35 +53,37 @@ function NavigationBar({ setPage }: NavigationProps) {
 							AG
 						</AvatarFallback>
 					</Avatar>
-					About Me
 				</Button>
 				<Button
 					value="projects"
 					onClick={
 						() => setPage("projects")
 					}
+					className="h-15 flex justify-center items-center"
 				>
-					<ClipboardIcon /> Projects
+					<ClipboardIcon className="size-lg"/>
 				</Button>
 				<Button 
 					value="publications"
 					onClick={
 						() => setPage("publications")
 					}
+					className="h-15 flex justify-center items-center"
 				>
-					<BookOpen /> Publications
+					<BookOpen className="size-lg"/>
 				</Button>
 				<Button 
 					value="connect"
 					onClick={
 						() => setPage("connect")
 					}
+					className="h-15 flex justify-center items-center"
 				>
-					<MessageCircleMore /> Connect
+					<MessageCircleMore className="size-lg"/>
 				</Button>
 			</ButtonGroup>
 		</div>
-		<div className="min-h-6" />
+		<div className="min-h-13" />
 		</>
 	);
 }
