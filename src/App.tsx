@@ -1,19 +1,25 @@
-import { Button } from "@/components/ui/button"
+import NavigationBar from "./components/NavigationBar/NavigationBar"
+
+import { useState } from "react";
+import AboutMe from "./components/AboutMe/AboutMe";
+import Projects from "./components/Projects/Projects";
+import Publications from "./components/Publications/Publications";
+import Connect from "./components/Connect/Connect";
 
 export function App() {
+  const [page, setPage] = useState("about-me");
+
+  function RenderPage() {
+    if (page === "about-me") return <AboutMe />
+    if (page == "projects") return <Projects />
+    if (page == "publications") return <Publications />
+    if (page == "connect") return <Connect />
+  }
+
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
-      </div>
+    <div className="w-full">
+      <NavigationBar setPage={setPage}/>
+      <RenderPage />
     </div>
   )
 }

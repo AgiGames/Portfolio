@@ -1,6 +1,9 @@
 @import "tailwindcss";
+@import "./typeset.css";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+@import "@fontsource-variable/roboto-slab";
+@import "@fontsource-variable/noto-serif";
 @import "@fontsource-variable/jetbrains-mono";
 @import "@fontsource-variable/figtree";
 
@@ -39,6 +42,9 @@
     --sidebar-accent-foreground: oklch(0.214 0.009 43.1);
     --sidebar-border: oklch(0.922 0.005 34.3);
     --sidebar-ring: oklch(0.714 0.014 41.2);
+    --font-roboto-slab: 'Roboto Slab Variable', serif;
+    --font-noto-serif: 'Noto Serif Variable', serif;
+    --font-jetbrains-mono: 'JetBrains Mono Variable', monospace;
 }
 
 .dark {
@@ -131,4 +137,13 @@
   html {
     @apply font-mono;
     }
+}
+
+.typeset-docs {
+  --typeset-font-body: var(--font-roboto-slab);
+  --typeset-font-heading: var(--font-noto-serif);
+  --typeset-font-mono: var(--font-jetbrains-mono);
+  --typeset-size: 15px;
+  --typeset-leading: 1.75;
+  --typeset-flow: 1.25em;
 }
